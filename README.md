@@ -1,107 +1,43 @@
-# Netflix Content Analytics | Power BI
+# Data Analytics Portfolio
 
-An interactive Power BI report built to explore a Netflix-style content catalogue. The report contains a main dashboard for content-library analysis and a second page showcasing DAX exercises.
+Welcome to my Data Analytics Portfolio. This repository showcases practical projects developed while building my skills in data analysis and business intelligence.
 
-## Dashboard Preview
+## Projects
 
-### Content Library Overview
+### Power BI
 
-![Netflix Content Analytics dashboard](images/netflix-dashboard.webp)
+| Project | Description | Tools |
+|---|---|---|
+| [Netflix Content Analytics](Netflix-Content-Analytics/) | Explore a Netflix-style content catalogue, including content types, countries, genres, release years and DAX exercises. | Power BI, DAX, Excel |
+| Toyota Sales Analytics | Coming soon. | Power BI, DAX |
+| Amazon Sales Analysis | Coming soon. | Power BI, DAX |
 
-### DAX Tasks
+## Skills & Tools
 
-![Netflix DAX tasks page](images/dax-tasks-page.webp)
+- **Business Intelligence:** Microsoft Power BI
+- **Data Analysis:** DAX, KPI analysis, exploratory analysis
+- **Data Preparation:** Excel, Power Query
+- **Data Visualization:** Interactive dashboards, slicers and report navigation
 
-## Project Objectives
+## Current Learning
 
-- Explore the distribution of movies and TV shows.
-- Compare catalogue size across countries and genres.
-- Review content added over time.
-- Provide interactive filtering and a detailed content table.
-- Practise DAX measures and calculations using the dataset.
+I am continuing my data analytics learning journey with Python and Statistics. New projects and skills will be added as I progress.
 
-## Report Pages
+## Repository Structure
 
-### 1. Dashboard — Content Library Overview
+```text
+power-bi-portfolio/
+├── README.md
+└── Netflix-Content-Analytics/
+    ├── README.md
+    ├── Netflix_Content_Analytics.pbix
+    ├── Dataset/
+    │   └── Netflix_DAX_Practice_Dataset.xlsx
+    └── Images/
+        ├── netflix-dashboard.webp
+        └── dax-tasks-page.webp
+```
 
-The main report page includes:
+---
 
-**KPI cards**
-- Total Contents: 1,200
-- TV Shows: 403
-- Movies: 797
-- Total Seasons: 2,713
-
-**Slicers**
-- Country
-- Type
-- Genre
-- Release Year
-- Director
-
-**Visuals**
-- Top countries by content
-- Movie and TV Show split
-- Top genres
-- Content added by year
-- Content details table
-
-### 2. Tasks — DAX Practice
-
-The second page presents the DAX exercises completed with the report, including:
-
-- Total content count
-- Longest and shortest movie duration
-- Movie and TV Show counts
-- Distinct title count
-- Country-level content count and content share
-- Total seasons calculations using `SUM` and `SUMX`
-- Country, genre, and title slicers
-
-## Dataset Structure
-
-The dataset table used in the Power BI model contains the following fields:
-
-| Field | Description |
-|---|---|
-| `Netflix_ID` | Unique content identifier |
-| `Title` | Content title |
-| `Type` | Content type, such as Movie or TV Show |
-| `Director` | Director name |
-| `Country` | Country associated with the content record |
-| `Date_Added` | Date the content was added to the catalogue |
-| `Release_Year` | Original release year |
-| `Rating` | Content rating |
-| `Duration` | Original duration field, containing movie duration or TV-show season text |
-| `Genre` | Genre/category of the content |
-| `Seasons` | Season-related source field |
-| `Duration_Minutes` | Numeric movie-duration field used for duration analysis |
-| `Season_Count` | Numeric season-count field used for season analysis |
-| `Content_Units` | Numeric content-unit field used in content-count calculations |
-
-The final four fields support the report's numeric calculations and analysis. Their exact transformation logic should be documented alongside the Power Query or DAX definitions when those formulas are confirmed.
-
-## Tools & Skills
-
-- Microsoft Power BI
-- DAX (Data Analysis Expressions)
-- Data preparation and data modelling
-- KPI design
-- Interactive slicers and report navigation
-- Data visualization
-
-## Repository Contents
-
-- `Netflix_Content_Analytics.pbix` — Power BI report file
-- `images/netflix-dashboard.webp` — main dashboard screenshot
-- `images/dax-tasks-page.webp` — DAX tasks page screenshot
-
-## Dataset Source
-
-The original dataset URL and its license/usage terms have not yet been confirmed. They will be added here once the source is identified.
-
-## Notes
-
-- KPI values shown above reflect the supplied dashboard screenshots. Values can change when report filters are applied.
-- The dataset preview shared for documentation contains some rows where the duration-related and derived numeric fields appear inconsistent. These records should be checked against the original workbook before describing the transformation rules as final.
-- This repository contains a learning project and is not affiliated with or endorsed by Netflix.
+This portfolio is a work in progress and will be updated with new projects.
