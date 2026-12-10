@@ -4,7 +4,9 @@ An interactive customer and sales analysis project developed in **Microsoft Powe
 
 ## Project Overview
 
-This project brings together customer and sales datasets in a Power BI report. The dashboard is intended to explore the available business data and present findings through interactive visualizations.
+This project brings together customer and sales datasets in a Power BI report. Before building the report, I used **Power Query Editor** to prepare, transform, and clean the source data so it could be used for analysis and visualization.
+
+The dashboard is intended to explore the available business data and present findings through interactive visualizations.
 
 The original assessment brief is included in the repository for reference.
 
@@ -21,6 +23,7 @@ The assessment brief used for this project is available here:
 ## Tools & Technologies
 
 - **Microsoft Power BI** — data modeling, report development, and visualization
+- **Power Query Editor** — data cleaning, preparation, and transformation
 - **Microsoft Excel** — source data files
 - **DAX** — analytical calculations and measures, where applicable
 
