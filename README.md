@@ -1,43 +1,43 @@
-# Data Analytics Portfolio
+# Power BI Portfolio
 
-Welcome to my Data Analytics Portfolio. This repository showcases practical projects developed while building my skills in data analysis and business intelligence.
+A collection of interactive dashboards and practical business intelligence projects built with **Microsoft Power BI**. This repository documents my progress in data analytics through hands-on projects, data preparation, DAX calculations, and dashboard development.
 
 ## Projects
 
-### Power BI
-
 | Project | Description | Tools |
 |---|---|---|
-| [Netflix Content Analytics](Netflix-Content-Analytics/) | Explore a Netflix-style content catalogue, including content types, countries, genres, release years and DAX exercises. | Power BI, DAX, Excel |
-| Toyota Sales Analytics | Coming soon. | Power BI, DAX |
-| Amazon Sales Analysis | Coming soon. | Power BI, DAX |
+| [Toyota Sales Analytics](Toyota-Sales-Analytics/) | Regional analysis of Toyota sales and stock data, with interactive overview and continent-level report pages. | Power BI, DAX, Excel, Power Query |
+| [Netflix Content Analytics](Netflix-Content-Analytics/) | Analysis of a Netflix-style content catalogue, including content types, countries, genres, release years, and DAX practice. | Power BI, DAX, Excel |
 
-## Skills & Tools
+## Skills Demonstrated
 
-- **Business Intelligence:** Microsoft Power BI
-- **Data Analysis:** DAX, KPI analysis, exploratory analysis
-- **Data Preparation:** Excel, Power Query
-- **Data Visualization:** Interactive dashboards, slicers and report navigation
+- **Business Intelligence:** Power BI reports and interactive dashboards
+- **Data Analysis:** DAX measures, KPI tracking, comparative analysis
+- **Data Preparation:** Excel and Power Query
+- **Data Visualization:** Charts, cards, slicers, and report navigation
+- **Report Interactivity:** Bookmarks, page navigation, reset and export controls
 
 ## Current Learning
 
-I am continuing my data analytics learning journey with Python and Statistics. New projects and skills will be added as I progress.
+I am currently expanding my data analytics skill set through Python and Statistics, while continuing to build practical projects.
 
 ## Repository Structure
 
 ```text
 power-bi-portfolio/
 ├── README.md
+├── Toyota-Sales-Analytics/
+│   ├── README.md
+│   ├── Toyota_Sales_Analytics.pbix
+│   ├── Dataset/
+│   └── Images/
 └── Netflix-Content-Analytics/
     ├── README.md
     ├── Netflix_Content_Analytics.pbix
     ├── Dataset/
-    │   └── Netflix_DAX_Practice_Dataset.xlsx
     └── Images/
-        ├── netflix-dashboard.webp
-        └── dax-tasks-page.webp
 ```
 
 ---
 
-This portfolio is a work in progress and will be updated with new projects.
+This portfolio is continuously evolving as I complete new projects and develop my analytical skills.
