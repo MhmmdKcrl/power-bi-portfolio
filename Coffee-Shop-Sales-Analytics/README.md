@@ -20,27 +20,31 @@ The dashboard is designed to help explore questions such as:
 
 ## Key Performance Indicators
 
-The report includes KPI cards for:
+The dashboard displays the following headline metrics:
 
-- Total Sales
-- Minimum Price
-- Maximum Price
-- Products Sold
-- Discount Sales
-- Total Profit
+| KPI | Dashboard Value |
+|---|---:|
+| Total Sales | 16.20K |
+| Total Profit | 9.02K |
+| Products Sold | 4,158 |
+| Minimum Price | $1.80 |
+| Maximum Price | $7.00 |
+| Discount Sales | 7.30K |
+| Coffee Category Sales | 2.84K |
+| Downtown Branch Profit | 1.95K |
 
-Values are calculated in the Power BI report and respond to the selected filters.
+These are the values shown in the dashboard's current default filter state. Some values are rounded for display.
 
 ## Dashboard Analysis
 
 ### Store and City Analysis
-Compare sales performance across stores and cities to identify differences between locations.
+Compare sales performance across Downtown, Mall, Airport, Old City, and University branches. The city chart shows each city's share of total sales.
 
 ### Customer Analysis
-Explore sales by customer type, including Guest and Member customers.
+Explore the sales split between Guest and Member customers.
 
 ### Category and Product Analysis
-Review category-level profitability and inspect product-level sales and profit details.
+Review category-level profitability across Sandwich, Cold Drinks, Tea, Coffee, and Bakery, and inspect product-level sales and profit details.
 
 ### Interactive Filtering
 The report provides slicers for:
@@ -53,13 +57,17 @@ The report provides slicers for:
 
 These filters allow users to explore the report from different business perspectives.
 
+## DAX Practice
+
+The report includes measures for total sales and profit, minimum and maximum price, category- and branch-level calculations, sales share, and a comparison of `SUM` and `SUMX` approaches for sales calculations.
+
 ## Data and Tools
 
 - **Power BI Desktop** — dashboard development and visualization
 - **DAX** — KPI calculations and analytical measures
 - **Excel** — source dataset
 
-The source workbook is included in the `Dataset/` folder. Original dataset provenance and licensing details have not been independently confirmed.
+The source workbook is included in the `Dataset/` folder as `Coffee_Shop_Dataset.xlsx`. Original dataset provenance and licensing details have not been independently confirmed.
 
 ## Repository Structure
 
