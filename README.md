@@ -7,6 +7,7 @@ A collection of interactive dashboards and practical business intelligence proje
 | Project | Description | Tools |
 |---|---|---|
 | [Coffee Shop Sales Analytics](Coffee-Shop-Sales-Analytics/) | Interactive analysis of coffee shop sales, store and city performance, customer types, product categories, and profitability. | Power BI, DAX, Excel |
+| [Customer Sales Analytics](Customer-Sales-Analytics/) | Customer and sales analysis developed as a practical mid-course assessment, with source workbooks and dashboard documentation. | Power BI, DAX, Excel |
 | [Toyota Sales Analytics](Toyota-Sales-Analytics/) | Regional analysis of Toyota sales and stock data, with an interactive overview and continent-level report pages. | Power BI, DAX, Excel, Power Query |
 | [Netflix Content Analytics](Netflix-Content-Analytics/) | Analysis of a Netflix-style content catalogue, including content types, countries, genres, release years, and DAX practice. | Power BI, DAX, Excel |
 
@@ -30,6 +31,11 @@ power-bi-portfolio/
 ├── Coffee-Shop-Sales-Analytics/
 │   ├── README.md
 │   ├── Coffee_Shop_Sales_Analytics.pbix
+│   ├── Dataset/
+│   └── Images/
+├── Customer-Sales-Analytics/
+│   ├── README.md
+│   ├── Customer_Sales_Analytics.pbix
 │   ├── Dataset/
 │   └── Images/
 ├── Toyota-Sales-Analytics/
