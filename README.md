@@ -6,16 +6,17 @@ A collection of interactive dashboards and practical business intelligence proje
 
 | Project | Description | Tools |
 |---|---|---|
-| [Toyota Sales Analytics](Toyota-Sales-Analytics/) | Regional analysis of Toyota sales and stock data, with interactive overview and continent-level report pages. | Power BI, DAX, Excel, Power Query |
+| [Coffee Shop Sales Analytics](Coffee-Shop-Sales-Analytics/) | Interactive analysis of coffee shop sales, store and city performance, customer types, product categories, and profitability. | Power BI, DAX, Excel |
+| [Toyota Sales Analytics](Toyota-Sales-Analytics/) | Regional analysis of Toyota sales and stock data, with an interactive overview and continent-level report pages. | Power BI, DAX, Excel, Power Query |
 | [Netflix Content Analytics](Netflix-Content-Analytics/) | Analysis of a Netflix-style content catalogue, including content types, countries, genres, release years, and DAX practice. | Power BI, DAX, Excel |
 
 ## Skills Demonstrated
 
 - **Business Intelligence:** Power BI reports and interactive dashboards
-- **Data Analysis:** DAX measures, KPI tracking, comparative analysis
+- **Data Analysis:** DAX measures, KPI tracking, comparative and profitability analysis
 - **Data Preparation:** Excel and Power Query
 - **Data Visualization:** Charts, cards, slicers, and report navigation
-- **Report Interactivity:** Bookmarks, page navigation, reset and export controls
+- **Report Interactivity:** Slicers, bookmarks, page navigation, and interactive filtering
 
 ## Current Learning
 
@@ -26,6 +27,11 @@ I am currently expanding my data analytics skill set through Python and Statisti
 ```text
 power-bi-portfolio/
 ├── README.md
+├── Coffee-Shop-Sales-Analytics/
+│   ├── README.md
+│   ├── Coffee_Shop_Sales_Analytics.pbix
+│   ├── Dataset/
+│   └── Images/
 ├── Toyota-Sales-Analytics/
 │   ├── README.md
 │   ├── Toyota_Sales_Analytics.pbix
